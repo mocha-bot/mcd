@@ -55,7 +55,9 @@ mcd cred provision aldiwildan mysql --db mydb --role readonly --mysql-dsn "root:
 ```
 
 # Employee: fetch credentials
-```mcd cred fetch --name aldiwildan```
+```
+mcd cred fetch --name aldiwildan
+```
 
 ## Author
 [Muhammad Wildan Aldiansyah - Mocha Bot Dev](https://github.com/aldiwildan77)
