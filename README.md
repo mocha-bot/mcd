@@ -47,6 +47,7 @@ Credential vault
 
 # Admin: provision access for an employee
 ```mcd cred create aldiwildan --pubkey age1...```
+
 ```mcd cred provision aldiwildan mysql --db mydb --role readonly --mysql-dsn "root:pass@tcp(host:3306)/"```
 
 # Employee: fetch credentials
