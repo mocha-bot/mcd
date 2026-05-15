@@ -1,4 +1,4 @@
-# mcd — mocha-deploy CLI
+# mcd - mocha CLI deployment
 
 Deploy the mocha stack to VPS targets. Manage secrets, credentials, and remote infrastructure from one binary.
 
@@ -46,11 +46,11 @@ mcd logs api       # tail api logs
 Credential vault
 
 # Admin: provision access for an employee
-``mcd cred create aldiwildan --pubkey age1...``
-``mcd cred provision aldiwildan mysql --db mydb --role readonly --mysql-dsn "root:pass@tcp(host:3306)/"``
+```mcd cred create aldiwildan --pubkey age1...```
+```mcd cred provision aldiwildan mysql --db mydb --role readonly --mysql-dsn "root:pass@tcp(host:3306)/"```
 
 # Employee: fetch credentials
-``mcd cred fetch --name aldiwildan``
+```mcd cred fetch --name aldiwildan```
 
 ## Author
 [Muhammad Wildan Aldiansyah - Mocha Bot Dev](https://github.com/aldiwildan77)
